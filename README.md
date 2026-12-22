@@ -9,6 +9,26 @@
 | **Автор** | webitproff |
 | **Репозиторий** | https://github.com/webitproff/usersavatarment-cotonti |
 
+
+
+___  
+> 
+> 
+> ### [Hosting that just works](https://beget.com/p1479352/hosting/virtual)  
+>   
+> **Dependable hosting for all your websites. Simple, hassle-free, and built to keep things running smoothly.**  
+> Get priority support with my projects when you sign up using my referral link.  
+>   
+>  <a href="https://beget.com/p1479352/hosting/virtual" rel="nofollow"><img width="57" height="57" alt="apple-touch-icon-57x57-precomposed" src="https://github.com/user-attachments/assets/24feef57-0fb1-4707-86e2-355c79af6e30" /></a>   
+>   
+>   
+> ### [Хостинг, который просто работает](https://beget.com/p1479352/hosting/virtual)  
+> **Готов для гарантированной работы любых ваших сайтов без танцев с бубном!**   
+>   Зарегистрируйтесь по моей ссылке и получите приоритетную поддержку при работе с моими разработками, и не только с ними.
+>   
+___ 
+
+
 Это руководство состоит из пяти частей. Каждая рассчитана на своего читателя: первая объясняет, что это за плагин, вторая нужна обычным пользователям сайта, третья владельцу и администратору, четвёртая разработчикам расширений, пятая содержит словарь терминов. Читать подряд необязательно: выберите свою часть в оглавлении.
 
 ---
